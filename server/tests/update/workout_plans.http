@@ -1,0 +1,37 @@
+### Activate Workout Plan
+PATCH http://localhost:5000/api/workout-plans/1/active
+Content-Type: application/json
+
+{
+  "is_active": true
+}
+
+###
+
+### Deactivate Workout Plan
+PATCH http://localhost:5000/api/workout-plans/1/active
+Content-Type: application/json
+
+{
+  "is_active": false
+}
+
+###
+
+### Activate Workout Plan 2
+PATCH http://localhost:5000/api/workout-plans/2/active
+Content-Type: application/json
+
+{
+  "is_active": true
+}
+
+###
+
+### Deactivate Workout Plan 3
+PATCH http://localhost:5000/api/workout-plans/3/active
+Content-Type: application/json
+
+{
+  "is_active": false
+}

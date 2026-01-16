@@ -1,0 +1,21 @@
+### Get All Check-ins (as Reception)
+GET http://localhost:5000/api/checkins
+X-User-ID: 6
+
+###
+
+### Get Check-ins for Member 1 (as Reception)
+GET http://localhost:5000/api/checkins?member_id=1
+X-User-ID: 6
+
+###
+
+### Get Check-ins for Member 2 (as Reception)
+GET http://localhost:5000/api/checkins?member_id=2
+X-User-ID: 6
+
+###
+
+### Get Check-ins for Member 3 (as Reception)
+GET http://localhost:5000/api/checkins?member_id=3
+X-User-ID: 6

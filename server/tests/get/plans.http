@@ -1,0 +1,22 @@
+### Get All Plans
+GET http://localhost:5000/api/plans
+
+###
+
+### Get Specific Plan by ID
+GET http://localhost:5000/api/plans/1
+
+###
+
+### Get Plan 2
+GET http://localhost:5000/api/plans/2
+
+###
+
+### Get Plan 3
+GET http://localhost:5000/api/plans/3
+
+###
+
+### Get Non-existent Plan (should return 404)
+GET http://localhost:5000/api/plans/999

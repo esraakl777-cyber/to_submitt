@@ -1,0 +1,74 @@
+### Test Role-Based Authorization
+
+# Test 1: Access without authentication (should fail)
+GET http://localhost:5000/api/members
+
+### Test 2: Access as Member (can view)
+GET http://localhost:5000/api/members
+X-User-ID: 1
+
+### Test 3: Member tries to create member (should fail)
+POST http://localhost:5000/api/members
+X-User-ID: 1
+Content-Type: application/json
+
+{
+  "full_name": "Test User",
+  "email": "test@example.com",
+  "phone": "0501234567",
+  "national_id": "123456789",
+  "password": "Password123!"
+}
+# Expected: 403 Forbidden - Required role: admin
+
+### Test 4: Admin creates member (should succeed)
+POST http://localhost:5000/api/members
+X-User-ID: 5
+Content-Type: application/json
+
+{
+  "full_name": "New Member",
+  "email": "newmember@example.com",
+  "phone": "0509876543",
+  "national_id": "987654321",
+  "password": "SecurePass123!"
+}
+# Expected: 201 Created
+
+### Test 5: Trainer creates workout plan (should succeed)
+POST http://localhost:5000/api/workout-plans
+X-User-ID: 3
+Content-Type: application/json
+
+{
+  "member_id": 1,
+  "title": "Strength Training Program",
+  "trainer_name": "Coach Mike",
+  "items": [
+    {
+      "exercise_name": "Bench Press",
+      "sets": 3,
+      "reps": 10,
+      "target_weight": 80.0
+    }
+  ]
+}
+# Expected: 201 Created
+
+### Test 6: Member tries to create workout plan (should fail)
+POST http://localhost:5000/api/workout-plans
+X-User-ID: 1
+Content-Type: application/json
+
+{
+  "member_id": 1,
+  "title": "My Plan",
+  "trainer_name": "Self",
+  "items": []
+}
+# Expected: 403 Forbidden - Required role: trainer, admin
+
+### Test 7: View workout plans (any authenticated user)
+GET http://localhost:5000/api/members/1/workout-plans
+X-User-ID: 1
+# Expected: 200 OK

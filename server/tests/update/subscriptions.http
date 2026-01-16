@@ -1,0 +1,42 @@
+### Freeze Subscription
+PATCH http://localhost:5000/api/subscriptions/1/freeze
+Content-Type: application/json
+
+{
+  "days": 7
+}
+
+###
+
+### Freeze Subscription for 14 days
+PATCH http://localhost:5000/api/subscriptions/2/freeze
+Content-Type: application/json
+
+{
+  "days": 14
+}
+
+###
+
+### Freeze Subscription for 30 days
+PATCH http://localhost:5000/api/subscriptions/3/freeze
+Content-Type: application/json
+
+{
+  "days": 30
+}
+
+###
+
+### Unfreeze Subscription
+PATCH http://localhost:5000/api/subscriptions/1/unfreeze
+
+###
+
+### Unfreeze Subscription 2
+PATCH http://localhost:5000/api/subscriptions/2/unfreeze
+
+###
+
+### Unfreeze Subscription 3
+PATCH http://localhost:5000/api/subscriptions/3/unfreeze

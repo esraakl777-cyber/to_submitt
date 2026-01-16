@@ -1,0 +1,41 @@
+### Member Check-in (Member 1)
+POST http://localhost:5000/api/checkins
+Content-Type: application/json
+X-User-ID: 1
+
+{
+  "member_id": 1
+}
+
+###
+
+### Member 2 Check-in
+POST http://localhost:5000/api/checkins
+Content-Type: application/json
+X-User-ID: 2
+
+{
+  "member_id": 2
+}
+
+###
+
+### Member 3 Check-in
+POST http://localhost:5000/api/checkins
+Content-Type: application/json
+X-User-ID: 3
+
+{
+  "member_id": 3
+}
+
+###
+
+### Member 1 Check-in Again
+POST http://localhost:5000/api/checkins
+Content-Type: application/json
+X-User-ID: 1
+
+{
+  "member_id": 1
+}

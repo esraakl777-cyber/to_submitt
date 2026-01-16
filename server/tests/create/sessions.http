@@ -1,0 +1,37 @@
+### Register Member to Class Session
+POST http://localhost:5000/api/classes/1/sessions
+Content-Type: application/json
+
+{
+  "member_id": 1
+}
+
+###
+
+### Register Member 2 to Class 1
+POST http://localhost:5000/api/classes/1/sessions
+Content-Type: application/json
+
+{
+  "member_id": 2
+}
+
+###
+
+### Register Member 1 to Class 2
+POST http://localhost:5000/api/classes/2/sessions
+Content-Type: application/json
+
+{
+  "member_id": 1
+}
+
+###
+
+### Register Member 3 to Class 3
+POST http://localhost:5000/api/classes/3/sessions
+Content-Type: application/json
+
+{
+  "member_id": 3
+}

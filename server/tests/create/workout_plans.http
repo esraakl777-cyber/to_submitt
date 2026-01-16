@@ -1,0 +1,105 @@
+### Create Workout Plan with Items
+POST http://localhost:5000/api/workout-plans
+Content-Type: application/json
+
+{
+  "member_id": 1,
+  "name": "Beginner Strength Training",
+  "description": "4-week beginner strength program",
+  "is_active": true,
+  "items": [
+    {
+      "day": "Monday",
+      "exercise": "Bench Press",
+      "sets": 3,
+      "reps": 10,
+      "weight_kg": 40
+    },
+    {
+      "day": "Monday",
+      "exercise": "Squats",
+      "sets": 3,
+      "reps": 12,
+      "weight_kg": 50
+    },
+    {
+      "day": "Wednesday",
+      "exercise": "Deadlift",
+      "sets": 3,
+      "reps": 8,
+      "weight_kg": 60
+    }
+  ]
+}
+
+###
+
+### Create Cardio Workout Plan
+POST http://localhost:5000/api/workout-plans
+Content-Type: application/json
+
+{
+  "member_id": 2,
+  "name": "Cardio Blast",
+  "description": "High-intensity cardio program",
+  "is_active": true,
+  "items": [
+    {
+      "day": "Tuesday",
+      "exercise": "Running",
+      "sets": 1,
+      "reps": 1,
+      "weight_kg": 0
+    },
+    {
+      "day": "Thursday",
+      "exercise": "Cycling",
+      "sets": 1,
+      "reps": 1,
+      "weight_kg": 0
+    },
+    {
+      "day": "Saturday",
+      "exercise": "Jump Rope",
+      "sets": 5,
+      "reps": 100,
+      "weight_kg": 0
+    }
+  ]
+}
+
+###
+
+### Create Full Body Workout Plan
+POST http://localhost:5000/api/workout-plans
+Content-Type: application/json
+
+{
+  "member_id": 3,
+  "name": "Full Body Workout",
+  "description": "Complete full body training",
+  "is_active": false,
+  "items": [
+    {
+      "day": "Monday",
+      "exercise": "Pull-ups",
+      "sets": 4,
+      "reps": 8,
+      "weight_kg": 0
+    },
+    {
+      "day": "Wednesday",
+      "exercise": "Overhead Press",
+      "sets": 3,
+      "reps": 10,
+      "weight_kg": 30
+    },
+    {
+      "day": "Friday",
+      "exercise": "Barbell Rows",
+      "sets": 4,
+      "reps": 10,
+      "weight_kg": 45
+    }
+  ]
+}

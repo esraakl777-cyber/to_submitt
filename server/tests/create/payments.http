@@ -1,0 +1,45 @@
+### Create Payment for Subscription
+POST http://localhost:5000/api/payments
+Content-Type: application/json
+
+{
+  "subscription_id": 1,
+  "amount": 100.00,
+  "reference": "PAY-2026-001"
+}
+
+###
+
+### Create Payment - Example 2
+POST http://localhost:5000/api/payments
+Content-Type: application/json
+
+{
+  "subscription_id": 2,
+  "amount": 150.50,
+  "reference": "PAY-2026-002"
+}
+
+###
+
+### Create Payment - Example 3
+POST http://localhost:5000/api/payments
+Content-Type: application/json
+
+{
+  "subscription_id": 3,
+  "amount": 200.00,
+  "reference": "PAY-2026-003"
+}
+
+###
+
+### Create Payment with Different Amount
+POST http://localhost:5000/api/payments
+Content-Type: application/json
+
+{
+  "subscription_id": 1,
+  "amount": 75.25,
+  "reference": "PAY-2026-004"
+}

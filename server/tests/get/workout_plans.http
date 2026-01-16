@@ -1,0 +1,42 @@
+### Get Workout Plans for Member 1
+GET http://localhost:5000/api/members/1/workout-plans
+
+###
+
+### Get Workout Plans for Member 2
+GET http://localhost:5000/api/members/2/workout-plans
+
+###
+
+### Get Workout Plans for Member 3
+GET http://localhost:5000/api/members/3/workout-plans
+
+###
+
+### Get Active Workout Plan for Member 1
+GET http://localhost:5000/api/members/1/workout-plans/active
+
+###
+
+### Get Active Workout Plan for Member 2
+GET http://localhost:5000/api/members/2/workout-plans/active
+
+###
+
+### Get Workout Plan Items
+GET http://localhost:5000/api/workout-plans/1/items
+
+###
+
+### Get Workout Plan 2 Items
+GET http://localhost:5000/api/workout-plans/2/items
+
+###
+
+### Get Specific Workout Item
+GET http://localhost:5000/api/workout-items/1
+
+###
+
+### Get Workout Item 2
+GET http://localhost:5000/api/workout-items/2

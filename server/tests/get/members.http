@@ -1,0 +1,22 @@
+### Get All Members
+GET http://localhost:5000/api/members
+
+###
+
+### Get Specific Member by ID
+GET http://localhost:5000/api/members/1
+
+###
+
+### Get Member 2
+GET http://localhost:5000/api/members/2
+
+###
+
+### Get Member 3
+GET http://localhost:5000/api/members/3
+
+###
+
+### Get Non-existent Member (should return 404)
+GET http://localhost:5000/api/members/999

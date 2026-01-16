@@ -1,0 +1,37 @@
+### Update Payment Status to Completed
+PUT http://localhost:5000/api/payments/1/status
+Content-Type: application/json
+
+{
+  "status": "completed"
+}
+
+###
+
+### Update Payment Status to Failed
+PUT http://localhost:5000/api/payments/2/status
+Content-Type: application/json
+
+{
+  "status": "failed"
+}
+
+###
+
+### Update Payment Status to Pending
+PUT http://localhost:5000/api/payments/3/status
+Content-Type: application/json
+
+{
+  "status": "pending"
+}
+
+###
+
+### Update Payment 1 Status to Refunded
+PUT http://localhost:5000/api/payments/1/status
+Content-Type: application/json
+
+{
+  "status": "refunded"
+}

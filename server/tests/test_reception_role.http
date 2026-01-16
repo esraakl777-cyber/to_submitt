@@ -1,0 +1,91 @@
+### Test RECEPTION Role Authorization
+
+# Test 1: MEMBER can create check-in (✓ allowed)
+POST http://localhost:5000/api/checkins
+Content-Type: application/json
+X-User-ID: 1
+
+{
+  "member_id": 1
+}
+# Expected: 201 Created
+
+###
+
+# Test 2: RECEPTION cannot create check-in (✗ forbidden)
+POST http://localhost:5000/api/checkins
+Content-Type: application/json
+X-User-ID: 6
+
+{
+  "member_id": 1
+}
+# Expected: 403 Forbidden - Access denied. Required role: member
+
+###
+
+# Test 3: TRAINER cannot create check-in (✗ forbidden)
+POST http://localhost:5000/api/checkins
+Content-Type: application/json
+X-User-ID: 3
+
+{
+  "member_id": 1
+}
+# Expected: 403 Forbidden - Access denied. Required role: member
+
+###
+
+# Test 4: ADMIN cannot create check-in (✗ forbidden)
+POST http://localhost:5000/api/checkins
+Content-Type: application/json
+X-User-ID: 5
+
+{
+  "member_id": 1
+}
+# Expected: 403 Forbidden - Access denied. Required role: member
+
+###
+
+# Test 5: RECEPTION can view check-ins (✓ allowed)
+GET http://localhost:5000/api/checkins
+X-User-ID: 6
+# Expected: 200 OK
+
+###
+
+# Test 6: MEMBER cannot view check-ins (✗ forbidden)
+GET http://localhost:5000/api/checkins
+X-User-ID: 1
+# Expected: 403 Forbidden - Access denied. Required role: reception
+
+###
+
+# Test 7: TRAINER cannot view check-ins (✗ forbidden)
+GET http://localhost:5000/api/checkins
+X-User-ID: 3
+# Expected: 403 Forbidden - Access denied. Required role: reception
+
+###
+
+# Test 8: ADMIN cannot view check-ins (✗ forbidden)
+GET http://localhost:5000/api/checkins
+X-User-ID: 5
+# Expected: 403 Forbidden - Access denied. Required role: reception
+
+###
+
+# Test 9: RECEPTION can view filtered check-ins
+GET http://localhost:5000/api/checkins?member_id=1
+X-User-ID: 6
+# Expected: 200 OK
+
+###
+
+# Summary:
+# - Only MEMBER can create check-ins (POST /api/checkins)
+# - Only RECEPTION can view check-ins (GET /api/checkins)
+# - This creates clear separation of duties:
+#   * Members self-check-in
+#   * Reception monitors attendance

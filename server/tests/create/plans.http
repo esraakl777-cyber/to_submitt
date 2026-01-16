@@ -1,0 +1,53 @@
+### Create Monthly Plan
+POST http://localhost:5000/api/plans
+Content-Type: application/json
+
+{
+  "name": "Monthly Membership",
+  "type": "duration",
+  "price": 100.00,
+  "valid_days": 30,
+  "max_entries": null
+}
+
+###
+
+### Create 3-Month Plan
+POST http://localhost:5000/api/plans
+Content-Type: application/json
+
+{
+  "name": "Quarterly Membership",
+  "type": "duration",
+  "price": 270.00,
+  "valid_days": 90,
+  "max_entries": null
+}
+
+###
+
+### Create Session-Based Plan
+POST http://localhost:5000/api/plans
+Content-Type: application/json
+
+{
+  "name": "10 Sessions Pack",
+  "type": "sessions",
+  "price": 150.00,
+  "valid_days": 60,
+  "max_entries": 10
+}
+
+###
+
+### Create Annual Plan
+POST http://localhost:5000/api/plans
+Content-Type: application/json
+
+{
+  "name": "Annual Membership",
+  "type": "duration",
+  "price": 1000.00,
+  "valid_days": 365,
+  "max_entries": null
+}

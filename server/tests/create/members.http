@@ -1,0 +1,39 @@
+### Create New Member
+POST http://localhost:5000/api/members
+Content-Type: application/json
+
+{
+  "full_name": "John Doe",
+  "email": "john.doe@example.com",
+  "phone": "555-0101",
+  "national_id": "1234567890",
+  "password": "SecurePassword123"
+}
+
+###
+
+### Create New Member - Example 2
+POST http://localhost:5000/api/members
+Content-Type: application/json
+
+{
+  "full_name": "Jane Smith",
+  "email": "jane.smith@example.com",
+  "phone": "555-0202",
+  "national_id": "0987654321",
+  "password": "AnotherPass456"
+}
+
+###
+
+### Create New Member - Minimum Fields
+POST http://localhost:5000/api/members
+Content-Type: application/json
+
+{
+  "full_name": "Mike Johnson",
+  "email": "mike.j@example.com",
+  "phone": "555-0303",
+  "national_id": "1122334455",
+  "password": "Password789"
+}

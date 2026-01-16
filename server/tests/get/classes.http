@@ -1,0 +1,22 @@
+### Get All Classes
+GET http://localhost:5000/api/classes
+
+###
+
+### Get Specific Class by ID
+GET http://localhost:5000/api/classes/1
+
+###
+
+### Get Class 2
+GET http://localhost:5000/api/classes/2
+
+###
+
+### Get Class 3
+GET http://localhost:5000/api/classes/3
+
+###
+
+### Get Non-existent Class (should return 404)
+GET http://localhost:5000/api/classes/999

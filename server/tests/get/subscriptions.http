@@ -1,0 +1,37 @@
+### Get All Subscriptions for Member 1
+GET http://localhost:5000/api/members/1/subscriptions
+
+###
+
+### Get All Subscriptions for Member 2
+GET http://localhost:5000/api/members/2/subscriptions
+
+###
+
+### Get All Subscriptions for Member 3
+GET http://localhost:5000/api/members/3/subscriptions
+
+###
+
+### Get Specific Subscription by ID
+GET http://localhost:5000/api/subscriptions/1
+
+###
+
+### Get Subscription 2
+GET http://localhost:5000/api/subscriptions/2
+
+###
+
+### Get Subscription Status for Member 1
+GET http://localhost:5000/api/members/1/subscription-status
+
+###
+
+### Get Subscription Status for Member 2
+GET http://localhost:5000/api/members/2/subscription-status
+
+###
+
+### Get Subscription Status for Member 3
+GET http://localhost:5000/api/members/3/subscription-status

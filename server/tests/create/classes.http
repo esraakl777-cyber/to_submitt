@@ -1,0 +1,53 @@
+### Create Yoga Class
+POST http://localhost:5000/api/classes
+Content-Type: application/json
+
+{
+  "title": "Morning Yoga",
+  "instructor": "Sarah Williams",
+  "start_time": "2026-01-15T08:00:00",
+  "duration_minutes": 60,
+  "capacity": 20
+}
+
+###
+
+### Create Spinning Class
+POST http://localhost:5000/api/classes
+Content-Type: application/json
+
+{
+  "title": "Evening Spinning",
+  "instructor": "Mike Johnson",
+  "start_time": "2026-01-15T18:00:00",
+  "duration_minutes": 45,
+  "capacity": 15
+}
+
+###
+
+### Create CrossFit Class
+POST http://localhost:5000/api/classes
+Content-Type: application/json
+
+{
+  "title": "CrossFit Beginners",
+  "instructor": "Tom Anderson",
+  "start_time": "2026-01-16T10:00:00",
+  "duration_minutes": 90,
+  "capacity": 12
+}
+
+###
+
+### Create Pilates Class
+POST http://localhost:5000/api/classes
+Content-Type: application/json
+
+{
+  "title": "Pilates Core",
+  "instructor": "Emma Davis",
+  "start_time": "2026-01-17T07:00:00",
+  "duration_minutes": 50,
+  "capacity": 18
+}

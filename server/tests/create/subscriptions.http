@@ -1,0 +1,41 @@
+### Create Subscription for Member
+POST http://localhost:5000/api/members/1/subscriptions
+Content-Type: application/json
+
+{
+  "plan_id": 1,
+  "start_date": "2026-01-15"
+}
+
+###
+
+### Create Subscription for Member 2
+POST http://localhost:5000/api/members/2/subscriptions
+Content-Type: application/json
+
+{
+  "plan_id": 2,
+  "start_date": "2026-01-20"
+}
+
+###
+
+### Create Subscription for Member 3
+POST http://localhost:5000/api/members/3/subscriptions
+Content-Type: application/json
+
+{
+  "plan_id": 3,
+  "start_date": "2026-02-01"
+}
+
+###
+
+### Create Subscription with Current Date
+POST http://localhost:5000/api/members/1/subscriptions
+Content-Type: application/json
+
+{
+  "plan_id": 1,
+  "start_date": "2026-01-12"
+}

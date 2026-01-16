@@ -1,0 +1,49 @@
+### Test Debt Validation in Check-in
+
+# Scenario: Member with pending payment should be denied entry
+
+### Step 1: Create payment for member 1's subscription (status defaults to "pending")
+POST http://localhost:5000/api/payments
+Content-Type: application/json
+
+{
+  "subscription_id": 1,
+  "amount": 300.00,
+  "reference": "INV-001"
+}
+
+### Step 2: Try to check in (should be DENIED due to pending payment)
+POST http://localhost:5000/api/checkins
+Content-Type: application/json
+X-User-ID: 1
+
+{
+  "member_id": 1
+}
+# Expected: 201 Created with result="denied" and reason="Pending payment exists"
+
+### Step 3: View check-in history (see denied entry)
+GET http://localhost:5000/api/checkins?member_id=1
+X-User-ID: 6
+
+### Step 4: Mark payment as paid
+PUT http://localhost:5000/api/payments/1/status
+Content-Type: application/json
+
+{
+  "status": "paid"
+}
+
+### Step 5: Try to check in again (should be APPROVED now)
+POST http://localhost:5000/api/checkins
+Content-Type: application/json
+X-User-ID: 1
+
+{
+  "member_id": 1
+}
+# Expected: 201 Created with result="approved" and reason="OK"
+
+### Step 6: View check-in history (see both denied and approved entries)
+GET http://localhost:5000/api/checkins?member_id=1
+X-User-ID: 6

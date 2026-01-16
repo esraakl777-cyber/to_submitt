@@ -1,0 +1,17 @@
+### Cancel Session Registration - Member 1 from Class 1
+DELETE http://localhost:5000/api/classes/1/sessions/1
+
+###
+
+### Cancel Session Registration - Member 2 from Class 1
+DELETE http://localhost:5000/api/classes/1/sessions/2
+
+###
+
+### Cancel Session Registration - Member 1 from Class 2
+DELETE http://localhost:5000/api/classes/2/sessions/1
+
+###
+
+### Cancel Session Registration - Member 3 from Class 3
+DELETE http://localhost:5000/api/classes/3/sessions/3

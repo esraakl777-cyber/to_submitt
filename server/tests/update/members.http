@@ -1,0 +1,49 @@
+### Update Member Information
+PUT http://localhost:5000/api/members/1
+Content-Type: application/json
+
+{
+  "full_name": "John Doe Updated",
+  "email": "john.updated@example.com",
+  "phone": "555-9999",
+  "status": "active"
+}
+
+###
+
+### Update Member 2
+PUT http://localhost:5000/api/members/2
+Content-Type: application/json
+
+{
+  "full_name": "Jane Smith Modified",
+  "email": "jane.modified@example.com",
+  "phone": "555-8888",
+  "status": "active"
+}
+
+###
+
+### Update Member Status to Inactive
+PUT http://localhost:5000/api/members/3
+Content-Type: application/json
+
+{
+  "full_name": "Mike Johnson",
+  "email": "mike.j@example.com",
+  "phone": "555-0303",
+  "status": "inactive"
+}
+
+###
+
+### Update Member Email Only
+PUT http://localhost:5000/api/members/1
+Content-Type: application/json
+
+{
+  "full_name": "John Doe",
+  "email": "john.newemail@example.com",
+  "phone": "555-0101",
+  "status": "active"
+}

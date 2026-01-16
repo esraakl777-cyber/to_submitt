@@ -1,0 +1,32 @@
+### Get All Payments
+GET http://localhost:5000/api/payments
+
+###
+
+### Get Payments for Specific Subscription
+GET http://localhost:5000/api/payments?subscription_id=1
+
+###
+
+### Get Payments for Subscription 2
+GET http://localhost:5000/api/payments?subscription_id=2
+
+###
+
+### Get Payments for Subscription 3
+GET http://localhost:5000/api/payments?subscription_id=3
+
+###
+
+### Get Specific Payment by ID
+GET http://localhost:5000/api/payments/1
+
+###
+
+### Get Payment 2
+GET http://localhost:5000/api/payments/2
+
+###
+
+### Get Payment 3
+GET http://localhost:5000/api/payments/3
